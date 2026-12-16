@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FutureTech Solutions | Innovative IT Consulting</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Bootstrap 4.0.0 CSS Lokal -->
+    <link rel="stylesheet" href="bootstrap-4.0.0-dist/css/bootstrap.min.css">
+    
+    <!-- Custom Theme CSS -->
+    <link rel="stylesheet" href="theme.css">
+</head>
+<body data-spy="scroll" data-target="#mainNav" data-offset="80">
+
+    <!-- ==========================================
+         NAVIGATION BAR (Bootstrap 4)
+    =========================================== -->
+    <nav id="mainNav" class="navbar navbar-expand-lg navbar-dark sticky-top shadow-sm">
+        <div class="container">
+            <!-- Logo Brand Custom (SVG) -->
+            <a class="navbar-brand d-flex align-items-center font-weight-bold" href="#home">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" class="mr-2" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="32" height="32" rx="8" fill="#00D2FF"/>
+                    <path d="M9 11H23M9 16H18M9 21H14" stroke="#0B132B" stroke-width="3" stroke-linecap="round"/>
+                </svg>
+                <span>FutureTech<span class="text-accent">.</span></span>
+            </a>
+
+            <!-- Butang Toggle Mobile -->
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" 
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Menu Navigasi -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ml-auto align-items-lg-center">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item ml-lg-3 mt-2 mt-lg-0">
+                        <a class="btn btn-accent btn-sm px-3 font-weight-bold" href="#contact">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==========================================
+         1. HOME PAGE / HERO SECTION
+    =========================================== -->
+    <header id="home" class="hero-section text-white d-flex align-items-center">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-7 mb-4 mb-lg-0">
+                    <span class="badge bg-accent-soft text-accent mb-3 px-3 py-2 rounded-pill">
+                        <i class="bi bi-cpu mr-1"></i> Next-Gen Enterprise IT
+                    </span>
+                    <h1 class="display-4 fw-extrabold mb-3">
+                        Empowering Businesses Through <span class="text-accent">Smart Technology</span>
+                    </h1>
+                    <p class="lead text-light mb-4" style="opacity: 0.85;">
+                        FutureTech Solutions delivers scalable cloud architecture, enterprise cybersecurity, and digital transformation strategies tailored for modern startups and global enterprises.
+                    </p>
+                    <div class="d-flex flex-wrap">
+                        <a href="#services" class="btn btn-accent btn-lg px-4 font-weight-bold mr-3 mb-2">Explore Services</a>
+                        <a href="#contact" class="btn btn-outline-light btn-lg px-4 mb-2">Book a Consultation</a>
+                    </div>
+
+                    <!-- Company Highlights -->
+                    <div class="row mt-5 pt-4 border-top border-secondary text-center text-sm-left">
+                        <div class="col-4">
+                            <h3 class="font-weight-bold text-accent mb-0">99.9%</h3>
+                            <small class="text-light">Uptime SLA</small>
+                        </div>
+                        <div class="col-4">
+                            <h3 class="font-weight-bold text-accent mb-0">250+</h3>
+                            <small class="text-light">Clients Served</small>
+                        </div>
+                        <div class="col-4">
+                            <h3 class="font-weight-bold text-accent mb-0">24/7</h3>
+                            <small class="text-light">Active Support</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kad Testimoni / Status di Sebelah Kanan -->
+                <div class="col-lg-5">
+                    <div class="card hero-card border-0 shadow-lg p-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="icon-box bg-accent text-dark mr-3">
+                                <i class="bi bi-shield-check h4 mb-0"></i>
+                            </div>
+                            <div>
+                                <h5 class="mb-0 text-white font-weight-bold">System Status: Optimal</h5>
+                                <small class="text-accent">ISO 27001 Certified Security</small>
+                            </div>
+                        </div>
+                        <p class="text-light small mb-4" style="opacity: 0.85;">
+                            "FutureTech migrated our entire infrastructure to AWS in 3 weeks with zero downtime and reduced our cloud bill by 34%."
+                        </p>
+                        <div class="d-flex align-items-center justify-content-between pt-3 border-top border-secondary">
+                            <span class="small text-light font-weight-bold">- Raudhah Juhari, CTO at FinCore</span>
+                            <span class="badge badge-success">Verified Client</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==========================================
+         2. ABOUT PAGE SECTION (Dengan Gambar office.jpg)
+    =========================================== -->
+    <section id="about" class="py-5 bg-light">
+        <div class="container py-4">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <h6 class="text-primary font-weight-bold text-uppercase">About FutureTech Solutions</h6>
+                    <h2 class="font-weight-bold mb-3">Bridging the Gap Between Business Goals & Technology</h2>
+                    <p class="text-muted">
+                        Founded in 2024, <strong>FutureTech Solutions</strong> is an agile IT consulting startup dedicated to helping organizations navigate complex digital landscapes. We believe technology should be an accelerator, not a bottleneck.
+                    </p>
+                    
+                    <!-- Kad Misi & Visi -->
+                    <div class="row mt-4">
+                        <div class="col-sm-6 mb-3">
+                            <div class="p-3 bg-white rounded shadow-sm border-left-primary h-100">
+                                <h5 class="font-weight-bold"><i class="bi bi-bullseye text-primary mr-2"></i>Our Mission</h5>
+                                <p class="small text-muted mb-0">
+                                    To deliver secure, cost-effective, and innovative IT solutions that drive measurable business growth.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 mb-3">
+                            <div class="p-3 bg-white rounded shadow-sm border-left-info h-100">
+                                <h5 class="font-weight-bold"><i class="bi bi-eye text-info mr-2"></i>Our Vision</h5>
+                                <p class="small text-muted mb-0">
+                                    To become the most trusted digital transformation partner for forward-thinking companies worldwide.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kolum Kanan: Gambar office.jpg & Accordion -->
+                <div class="col-lg-6">
+                    <!-- Gambar Pejabat Responsif (Bootstrap .img-fluid) -->
+                    <div class="mb-4">
+                        <img src="offfice.jpg" 
+                             class="img-fluid rounded shadow-sm w-100" 
+                             style="max-height: 280px; object-fit: cover;" 
+                             alt="FutureTech Solutions Office & Team">
+                    </div>
+
+                    <!-- Accordion Nilai Teras -->
+                    <div class="card border-0 shadow-sm p-4">
+                        <h4 class="font-weight-bold mb-3">Why Choose FutureTech?</h4>
+                        <div id="aboutAccordion">
+                            <div class="card mb-2">
+                                <div class="card-header bg-white" id="headingOne">
+                                    <h6 class="mb-0">
+                                        <button class="btn btn-link font-weight-bold text-dark p-0 text-left" data-toggle="collapse" data-target="#collapseOne" aria-expanded="true">
+                                            1. Tailored IT Roadmaps
+                                        </button>
+                                    </h6>
+                                </div>
+                                <div id="collapseOne" class="collapse show" data-parent="#aboutAccordion">
+                                    <div class="card-body text-muted small">
+                                        We never use cookie-cutter templates. Every solution is architected specifically around your budget, team size, and scaling goals.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="card mb-2">
+                                <div class="card-header bg-white" id="headingTwo">
+                                    <h6 class="mb-0">
+                                        <button class="btn btn-link collapsed font-weight-bold text-dark p-0 text-left" data-toggle="collapse" data-target="#collapseTwo" aria-expanded="false">
+                                            2. Security-First Architecture
+                                        </button>
+                                    </h6>
+                                </div>
+                                <div id="collapseTwo" class="collapse" data-parent="#aboutAccordion">
+                                    <div class="card-body text-muted small">
+                                        Zero-trust security protocols and continuous vulnerability monitoring are embedded into every project from day one.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="card">
+                                <div class="card-header bg-white" id="headingThree">
+                                    <h6 class="mb-0">
+                                        <button class="btn btn-link collapsed font-weight-bold text-dark p-0 text-left" data-toggle="collapse" data-target="#collapseThree" aria-expanded="false">
+                                            3. Transparent Pricing & Agile Delivery
+                                        </button>
+                                    </h6>
+                                </div>
+                                <div id="collapseThree" class="collapse" data-parent="#aboutAccordion">
+                                    <div class="card-body text-muted small">
+                                        Weekly sprint demos and clear milestone billing ensure you stay in full control throughout the project lifecycle.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         3. SERVICES PAGE SECTION
+    =========================================== -->
+    <section id="services" class="py-5">
+        <div class="container py-4">
+            <div class="text-center max-w-700 mx-auto mb-5">
+                <h6 class="text-primary font-weight-bold text-uppercase">What We Offer</h6>
+                <h2 class="font-weight-bold">Comprehensive IT Consulting Services</h2>
+                <p class="text-muted">Click on any service below to view deliverables and request a tailored quote.</p>
+            </div>
+
+            <div class="row">
+                <!-- Servis 1 -->
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="card service-card h-100 border-0 shadow-sm p-3">
+                        <div class="card-body d-flex flex-column">
+                            <div class="service-icon bg-light text-primary mb-3">
+                                <i class="bi bi-diagram-3 h3 mb-0"></i>
+                            </div>
+                            <h5 class="card-title font-weight-bold">IT Strategy & Planning</h5>
+                            <p class="card-text text-muted small flex-grow-1">
+                                Digital transformation roadmaps, infrastructure audits, and technology stack optimization.
+                            </p>
+                            <button class="btn btn-outline-primary btn-sm mt-3 view-service-btn" 
+                                    data-title="IT Strategy & Planning"
+                                    data-desc="Includes full IT infrastructure audit, 3-year digital scaling roadmap, vendor selection, and budget optimization."
+                                    data-toggle="modal" data-target="#serviceModal">
+                                Learn More <i class="bi bi-arrow-right ml-1"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Servis 2 -->
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="card service-card h-100 border-0 shadow-sm p-3">
+                        <div class="card-body d-flex flex-column">
+                            <div class="service-icon bg-light text-info mb-3">
+                                <i class="bi bi-cloud-check h3 mb-0"></i>
+                            </div>
+                            <h5 class="card-title font-weight-bold">Cloud Computing</h5>
+                            <p class="card-text text-muted small flex-grow-1">
+                                Seamless migration, hybrid-cloud setup, and DevOps automation across AWS, Azure, and GCP.
+                            </p>
+                            <button class="btn btn-outline-primary btn-sm mt-3 view-service-btn"
+                                    data-title="Cloud Computing"
+                                    data-desc="Zero-downtime cloud migration, Kubernetes container orchestration, CI/CD pipelines, and automated backups."
+                                    data-toggle="modal" data-target="#serviceModal">
+                                Learn More <i class="bi bi-arrow-right ml-1"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Servis 3 -->
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="card service-card h-100 border-0 shadow-sm p-3">
+                        <div class="card-body d-flex flex-column">
+                            <div class="service-icon bg-light text-danger mb-3">
+                                <i class="bi bi-shield-lock h3 mb-0"></i>
+                            </div>
+                            <h5 class="card-title font-weight-bold">Cybersecurity Consulting</h5>
+                            <p class="card-text text-muted small flex-grow-1">
+                                Penetration testing, compliance readiness (ISO/GDPR), and 24/7 threat detection systems.
+                            </p>
+                            <button class="btn btn-outline-primary btn-sm mt-3 view-service-btn"
+                                    data-title="Cybersecurity Consulting"
+                                    data-desc="Comprehensive vulnerability assessments, endpoint protection, ransomware recovery planning, and employee security training."
+                                    data-toggle="modal" data-target="#serviceModal">
+                                Learn More <i class="bi bi-arrow-right ml-1"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Servis 4 -->
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="card service-card h-100 border-0 shadow-sm p-3">
+                        <div class="card-body d-flex flex-column">
+                            <div class="service-icon bg-light text-success mb-3">
+                                <i class="bi bi-code-slash h3 mb-0"></i>
+                            </div>
+                            <h5 class="card-title font-weight-bold">Software Development</h5>
+                            <p class="card-text text-muted small flex-grow-1">
+                                Custom web applications, API integrations, and scalable enterprise software built with modern frameworks.
+                            </p>
+                            <button class="btn btn-outline-primary btn-sm mt-3 view-service-btn"
+                                    data-title="Software Development"
+                                    data-desc="Full-stack web and mobile app development, legacy system modernization, and REST/GraphQL API engineering."
+                                    data-toggle="modal" data-target="#serviceModal">
+                                Learn More <i class="bi bi-arrow-right ml-1"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         4. CONTACT PAGE SECTION (Borang Pertanyaan)
+    =========================================== -->
+    <section id="contact" class="py-5 bg-light">
+        <div class="container py-4">
+            <div class="row">
+                <!-- Maklumat Perhubungan -->
+                <div class="col-lg-5 mb-4 mb-lg-0">
+                    <h6 class="text-primary font-weight-bold text-uppercase">Get In Touch</h6>
+                    <h2 class="font-weight-bold mb-3">Let's Discuss Your Next IT Project</h2>
+                    <p class="text-muted mb-4">
+                        Have questions about cloud migration, security audits, or custom software? Fill out the form and an advisor will respond within 24 hours.
+                    </p>
+
+                    <div class="d-flex align-items-start mb-3">
+                        <i class="bi bi-geo-alt-fill text-primary h5 mr-3"></i>
+                        <div>
+                            <h6 class="font-weight-bold mb-0">Headquarters</h6>
+                            <small class="text-muted">Suite 402, Tech Innovation Hub, Cyberjaya, Malaysia</small>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-start mb-3">
+                        <i class="bi bi-envelope-fill text-primary h5 mr-3"></i>
+                        <div>
+                            <h6 class="font-weight-bold mb-0">Email Us</h6>
+                            <small class="text-muted">hello@futuretechsolutions.io</small>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-start">
+                        <i class="bi bi-telephone-fill text-primary h5 mr-3"></i>
+                        <div>
+                            <h6 class="font-weight-bold mb-0">Call Direct</h6>
+                            <small class="text-muted">+60 3-8890 4512 (Mon–Fri, 9am–6pm)</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Borang Pertanyaan Pelanggan -->
+                <div class="col-lg-7">
+                    <div class="card border-0 shadow-sm p-4 p-md-5">
+                        <!-- Mesej Berjaya -->
+                        <div id="formSuccessAlert" class="alert alert-success d-none" role="alert">
+                            <i class="bi bi-check-circle-fill mr-2"></i>
+                            <strong>Thank you!</strong> Your inquiry has been received. Our consulting team will reach out shortly.
+                        </div>
+
+                        <form id="contactForm" class="needs-validation" novalidate>
+                            <div class="form-row">
+                                <div class="form-group col-md-6">
+                                    <label for="fullName" class="font-weight-bold">Full Name *</label>
+                                    <input type="text" class="form-control" id="fullName" placeholder="e.g., Ahmad Razak" required>
+                                    <div class="invalid-feedback">Please enter your full name.</div>
+                                </div>
+
+                                <div class="form-group col-md-6">
+                                    <label for="emailAddress" class="font-weight-bold">Work Email *</label>
+                                    <input type="email" class="form-control" id="emailAddress" placeholder="name@company.com" required>
+                                    <div class="invalid-feedback">Please provide a valid email address.</div>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="serviceSelect" class="font-weight-bold">Service Interested In *</label>
+                                <select class="form-control" id="serviceSelect" required>
+                                    <option value="" selected disabled>Choose a service...</option>
+                                    <option value="IT Strategy & Planning">IT Strategy & Planning</option>
+                                    <option value="Cloud Computing">Cloud Computing</option>
+                                    <option value="Cybersecurity Consulting">Cybersecurity Consulting</option>
+                                    <option value="Software Development">Software Development</option>
+                                </select>
+                                <div class="invalid-feedback">Please select a service.</div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="messageBox" class="font-weight-bold">Project Details *</label>
+                                <textarea class="form-control" id="messageBox" rows="4" placeholder="Tell us about your project timeline and goals..." required></textarea>
+                                <div class="invalid-feedback">Please enter a brief message.</div>
+                            </div>
+
+                            <div class="form-group">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="privacyCheck" required>
+                                    <label class="form-check-label small text-muted" for="privacyCheck">
+                                        I agree to receive consultation follow-ups from FutureTech Solutions.
+                                    </label>
+                                    <div class="invalid-feedback">You must agree before submitting.</div>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-lg btn-block font-weight-bold mt-3">
+                                Send Inquiry <i class="bi bi-send ml-2"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         FOOTER
+    =========================================== -->
+    <footer class="text-white py-4">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-left mb-2 mb-md-0">
+                    <span class="font-weight-bold">FutureTech Solutions</span> &copy; 2026. All rights reserved.
+                </div>
+                <div class="col-md-6 text-center text-md-right">
+                    <a href="#home" class="text-light text-decoration-none mr-3 small">Home</a>
+                    <a href="#about" class="text-light text-decoration-none mr-3 small">About</a>
+                    <a href="#services" class="text-light text-decoration-none mr-3 small">Services</a>
+                    <a href="#contact" class="text-light text-decoration-none small">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================
+         MODAL INTERAKTIF UNTUK BUTIRAN SERVIS (Bootstrap 4)
+    =========================================== -->
+    <div class="modal fade" id="serviceModal" tabindex="-1" role="dialog" aria-labelledby="serviceModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content border-0 shadow">
+                <div class="modal-header bg-dark text-white">
+                    <h5 class="modal-title font-weight-bold" id="serviceModalLabel">Service Details</h5>
+                    <button type="button" class="close text-white" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <p id="serviceModalBody" class="text-muted mb-0"></p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary btn-sm" data-dismiss="modal">Close</button>
+                    <a href="#contact" id="modalQuoteBtn" class="btn btn-primary btn-sm">Request This Service</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- jQuery & Popper.js (Wajib untuk Bootstrap 4.0.0) -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+
+    <!-- Bootstrap 4.0.0 JS Lokal -->
+    <script src="bootstrap-4.0.0-dist/js/bootstrap.min.js"></script>
+    
+    <!-- Custom Theme JavaScript -->
+    <script src="theme.js"></script>
+</body>
+</html>

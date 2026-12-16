@@ -1,0 +1,144 @@
+/* ==========================================================================
+   FutureTech Solutions - Custom Theme Stylesheet (Bootstrap 4 Compatible)
+   ========================================================================== */
+
+:root {
+    --ft-primary: #0F4C81;          /* Warna Utama Biru FutureTech */
+    --ft-navy: #0B132B;             /* Latar Belakang Gelap Navy */
+    --ft-accent: #00D2FF;           /* Warna Aksen Cyan */
+    --ft-accent-hover: #00b8e6;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: #1e293b;
+}
+
+/* Override Warna Primary Bootstrap 4 */
+.text-primary {
+    color: var(--ft-primary) !important;
+}
+
+.btn-primary {
+    background-color: var(--ft-primary);
+    border-color: var(--ft-primary);
+}
+
+.btn-primary:hover {
+    background-color: #0b3961;
+    border-color: #0b3961;
+}
+
+.btn-outline-primary {
+    color: var(--ft-primary);
+    border-color: var(--ft-primary);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--ft-primary);
+    border-color: var(--ft-primary);
+    color: #ffffff;
+}
+
+/* Warna & Butang Custom */
+.text-accent {
+    color: var(--ft-accent) !important;
+}
+
+.bg-accent {
+    background-color: var(--ft-accent) !important;
+}
+
+.bg-accent-soft {
+    background-color: rgba(0, 210, 255, 0.15);
+}
+
+.btn-accent {
+    background-color: var(--ft-accent);
+    color: var(--ft-navy);
+    border: none;
+    transition: all 0.25s ease;
+}
+
+.btn-accent:hover {
+    background-color: var(--ft-accent-hover);
+    color: var(--ft-navy);
+    transform: translateY(-2px);
+}
+
+.fw-extrabold {
+    font-weight: 800;
+}
+
+.max-w-700 {
+    max-width: 700px;
+}
+
+.border-left-primary {
+    border-left: 4px solid var(--ft-primary) !important;
+}
+
+.border-left-info {
+    border-left: 4px solid #17a2b8 !important;
+}
+
+/* Gaya Navbar & Footer */
+#mainNav, footer {
+    background-color: var(--ft-navy);
+}
+
+.navbar-nav .nav-link {
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: var(--ft-accent) !important;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, #0B132B 0%, #1C2541 60%, #0F4C81 100%);
+    min-height: 85vh;
+}
+
+.hero-card {
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.12) !important;
+    border-radius: 1rem;
+}
+
+.icon-box {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Animasi Hover pada Kad Servis */
+.service-card {
+    border-radius: 0.85rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(11, 19, 43, 0.1) !important;
+}
+
+.service-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
